@@ -101,3 +101,6 @@ Even without Gemini API:
 
 The app is **production-ready** - just needs API enabled for real AI!
 
+
+
+

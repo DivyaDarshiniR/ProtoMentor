@@ -118,3 +118,6 @@ Your Firebase integration is complete. Users can now:
 
 **Note**: Firebase free tier (Spark plan) is sufficient for hackathons. No credit card required!
 
+
+
+

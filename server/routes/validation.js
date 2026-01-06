@@ -74,3 +74,6 @@ router.post('/analyze-circuit', upload.single('image'), async (req, res) => {
 
 module.exports = router;
 
+
+
+

@@ -172,3 +172,6 @@ MIT License
 
 **Note**: This project demonstrates the power of Google's AI stack for educational applications. The combination of Gemini's reasoning, Firebase's infrastructure, and Google Cloud's services creates a unique, scalable learning platform.
 
+
+
+

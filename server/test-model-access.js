@@ -62,3 +62,6 @@ if (workingModel) {
   console.log('3. Try creating a new API key from: https://aistudio.google.com/app/apikey');
 }
 
+
+
+
